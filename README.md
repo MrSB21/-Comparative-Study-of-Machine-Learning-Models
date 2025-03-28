@@ -112,10 +112,11 @@ The pipeline outputs various visual aids:
 ## 👨‍💻 Team Members
 
 **Group Name:** ML Mavericks  
-- [Your Name 1]  
-- [Your Name 2]  
-- [Your Name 3]  
-- [Your Name 4]
+- Ritwik Mishra
+- Shivasmi Sharma  
+- Ishwari Niphade
+- Arpit Mahapatra
+- Suraj Borude
 
 ---
 
