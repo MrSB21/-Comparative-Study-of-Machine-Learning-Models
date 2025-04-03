@@ -5,10 +5,9 @@ check_branch_name:
   stage: validate
   script:
     - echo "🔍 Validating branch name: $CI_COMMIT_REF_NAME"
+    - BRANCH_REGEX="^(regression|classification|clustering|ilp-classification|rl)/(svm|tree|mlp|perceptron|nb|bayes|kmeans|hierarchical|aleph|pygol|ql|dql|preprocessing)/(ritwik|arpit|shivasmi|ishwari|suraj)$"
     - |
-      BRANCH_REGEX="^(regression|classification|clustering|ilp-classification|rl)/(svm|tree|mlp|perceptron|nb|bayes|kmeans|hierarchical|aleph|pygol|ql|dql|preprocessing)/(ritwik|arpit|shivasmi|ishwari|suraj)$"
-
-      if [[ $CI_COMMIT_REF_NAME =~ $BRANCH_REGEX ]]; then
+      if [[ "$CI_COMMIT_REF_NAME" =~ $BRANCH_REGEX ]]; then
         echo "✅ Branch name is valid."
       else
         echo "❌ Branch name is INVALID: '$CI_COMMIT_REF_NAME'"
