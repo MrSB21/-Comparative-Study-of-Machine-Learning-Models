@@ -17,5 +17,7 @@ check_branch_name:
     fi
   only:
     - branches
+  except:
+    - main
   tags:
-    - pages   # 👈 Required to match the available runner
+    - pages
